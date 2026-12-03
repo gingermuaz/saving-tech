@@ -442,14 +442,36 @@
 
         /* What data do we delete */
         .delete-list {
-            margin: 1.5rem 0 1.5rem 1.5rem;
+            list-style: none;
+            margin: 1.5rem 0;
+            padding: 0;
             font-size: 1.05rem;
             color: #374151;
-            line-height: 1.8;
+            line-height: 1.6;
         }
 
         .delete-list li {
-            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 0.875rem;
+        }
+
+        .delete-icon {
+            flex: 0 0 2.75rem;
+            width: 2.75rem;
+            height: 2.75rem;
+            border-radius: 50%;
+            background-color: var(--white);
+            color: var(--icon-blue);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .delete-icon svg {
+            width: 1.5rem;
+            height: 1.5rem;
         }
 
         /* Policy Callout Box */
@@ -662,6 +684,7 @@
                     <a href="index.html#services" class="nav-link">Our Services</a>
                     <div class="nav-menu">
                         <a href="Assetswecollectrecycle.html">Assets we collect &amp; recycle</a>
+                        <a href="Documentscertificates.html">Documents &amp; certificates</a>
                         <a href="FAQs.html">FAQs</a>
                     </div>
                 </div>
@@ -672,12 +695,6 @@
                         <a href="DataSecurityArticles.html">Data security articles</a>
                         <a href="Harddrivemediadestruction.html">Hard drive &amp; media destruction</a>
                         <a href="SecureDataDestruction.html">Secure data destruction</a>
-                    </div>
-                </div>
-                <div class="nav-item has-menu">
-                    <a href="AboutUs.html" class="nav-link">About Us</a>
-                    <div class="nav-menu">
-                        <a href="Documentscertificates.html">Documents &amp; certificates</a>
                     </div>
                 </div>
                 <a href="Book.html#form-section" class="nav-cta">Book a Collection</a>
@@ -746,7 +763,14 @@
                             <p class="form-subtitle">Takes less than 2 minutes. We'll confirm collection options by email or phone.</p>
                             <p class="form-desc">Tell us what you need collected and we'll confirm the next available collection slot. We'll collect from your premises, securely process your equipment, destroy sensitive data, and provide the certificates you need.</p>
 
-                            <form class="booking-form" id="destructionBookingForm">
+                            <form class="booking-form" id="destructionBookingForm" action="https://formsubmit.co/Helal0121@gmail.com" method="POST">
+                                <!-- Sent by FormSubmit (formsubmit.co) to Saving Tech by email; see js/main.js -->
+                                <input type="hidden" name="_subject" value="New secure data destruction request (savingtech.co.uk)">
+                                <input type="hidden" name="_template" value="table">
+                                <input type="hidden" name="_captcha" value="false">
+                                <input type="hidden" name="_next" value="https://savingtech.co.uk/ThankYou.html">
+                                <input type="hidden" name="sent_from" value="savingtech.co.uk/SecureDataDestruction.html">
+                                <div class="form-honeypot" aria-hidden="true"><label>Leave this field empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
                                 <div class="form-group">
                                     <label>Enquiry type *</label>
                                     <div class="radio-group">
@@ -813,37 +837,23 @@
                                 <button type="submit" class="btn-submit-green">REQUEST MY COLLECTION</button>
                             </form>
                         </div>
-
-                        <!-- Policy Box (Moved to Left Column) -->
-                        <div class="policy-box">
-                            <div>
-                                <h3>Should I create a Data Destruction Policy?</h3>
-                                <p>If your business handles sensitive or confidential information, and most do, a written data destruction policy is worth having in place before you need it. It sets out when data should be destroyed, who's responsible for making it happen, and what evidence you keep to prove it took place. Without one, these decisions tend to get made ad hoc, by whoever happens to be clearing out a cupboard or a store room, which is exactly how sensitive data ends up leaving a business unaccounted for.</p>
-                                <p>We've covered what a good policy should include in our guide &ndash; <a href="DataSecurityArticles.html" class="inline-link">Data security in IT Recycling</a>.</p>
-                            </div>
-                            <svg viewBox="0 0 24 24" fill="none" stroke="#111827" stroke-width="1.5">
-                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-                                <rect x="9" y="11" width="6" height="5" rx="1"/>
-                                <path d="M10 11V9a2 2 0 1 1 4 0v2"/>
-                            </svg>
-                        </div>
                     </div>
 
                     <!-- Right Column: Levels & Further Content -->
                     <div class="levels-content">
-                        <h2>What levels of secure data destruction do we offer?</h2>
-                        <p class="levels-intro">Every collection includes data destruction as standard &ndash; at no extra cost. We offer two service levels, depending on how much documentation you need:</p>
+                        <h2>Data Destruction Levels</h2>
+                        <p class="levels-intro">Every collection includes data sanitization at no extra charge, with an optional audit-trail upgrade for stricter documentation needs:</p>
 
                         <div class="level-card">
                             <h3>Standard data destruction</h3>
-                            <p class="level-price">This is free of charge with every collection.</p>
-                            <p class="level-desc">All data-bearing devices are erased, degaussed or destroyed, and you receive a general <a href="Documentscertificates.html" class="inline-link">Certificate of Destruction</a>.</p>
+                            <p class="level-price">Free with every collection.</p>
+                            <p class="level-desc">All data-bearing drives and storage devices are erased or physically drilled, and you receive a general <a href="Documentscertificates.html" class="inline-link">Certificate of Destruction</a> confirming completion. Drives that cannot be erased via software are physically drilled rather than degaussed.</p>
                         </div>
 
                         <div class="level-card">
                             <h3>Enhanced data destruction</h3>
-                            <p class="level-price">This service costs £5 (ex. VAT) per asset.</p>
-                            <p class="level-desc">This is an optional additional service, and provides a full end-to-end asset list and an individual wiping report for each asset (if cryptographically erased), giving you a complete audit trail for compliance or client reporting.</p>
+                            <p class="level-price">£5 ex. VAT per asset.</p>
+                            <p class="level-desc">Adds a full end-to-end asset list alongside individual erasure certificates and logs for each wiped drive&mdash;recording the wipe method used, completion timestamps, and pass/fail verification status to support compliance or client reporting.</p>
                             <ul>
                                 <li>Read more about <a href="Harddrivemediadestruction.html" class="inline-link">hard drive destruction certificates and audit trails</a>.</li>
                                 <li>For the specific methods behind each service level, see <a href="DataDestructionMethods.html" class="inline-link">Secure Data erasure</a>.</li>
@@ -852,47 +862,36 @@
 
                         <div class="info-block">
                             <h2>Speed of service</h2>
-                            <p>It's important that your data is collected promptly and properly erased as soon as possible thereafter to minimise risk. We're an agile SME, and can usually collect any volume of IT assets from anywhere in the UK within a few days.</p>
-                        </div>
-
-                        <div class="info-block">
-                            <h2>How we protect your data during collection and storage?</h2>
-                            <p>Data security depends on the people and processes handling your equipment, not just the destruction method itself. Everyone who handles your data-bearing devices, from collection driver to processing technician, is vetted and DBS-checked. Our fleet has full tracking capabilities, so your equipment is accounted for from the moment it's collected, and it's stored at a facility that meets Environment Agency requirements for secure storage. Review a full list of our <a href="Documentscertificates.html" class="inline-link">licenses and accreditations</a> for more detail.</p>
-
-                            <div class="steps-grid">
-                                <div class="step-card">
-                                    <div class="step-number">1</div>
-                                    <p>Vetted, DBS-checked staff</p>
-                                </div>
-                                <div class="step-card">
-                                    <div class="step-number">2</div>
-                                    <p>Tracked, monitored vehicles</p>
-                                </div>
-                                <div class="step-card">
-                                    <div class="step-number">3</div>
-                                    <p>Secure premises</p>
-                                </div>
-                                <div class="step-card">
-                                    <div class="step-number">4</div>
-                                    <p>Signed chain of custody</p>
-                                </div>
-                            </div>
-
-                            <p>On collection, our driver will ask you to sign a Duty of Care Waste Transfer Note, and we send a copy by email straight away, so you have a documented chain of custody from the outset. Everything we do is <a href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/" class="inline-link" target="_blank" rel="noopener">GDPR</a> and <a href="https://www.legislation.gov.uk/uksi/2013/3113/contents" class="inline-link" target="_blank" rel="noopener">WEEE compliant</a>, and we're ICO registered for data protection, and every job is carried out to standards approved by the <a href="https://www.ncsc.gov.uk/guidance/secure-sanitisation-storage-media" class="inline-link" target="_blank" rel="noopener">National Cyber Security Centre (NCSC)</a>.</p>
+                            <p>All erasure follows <strong>NIST SP 800-88 Rev. 2</strong> and <strong>British HMG Infosec Standard 5</strong>. See <a href="Harddrivemediadestruction.html" class="inline-link">hard drive destruction certificates and audit trails</a> for reporting details, or <a href="DataDestructionMethods.html" class="inline-link">Secure Data erasure</a> for specific destruction methods.</p>
                         </div>
 
                         <div class="info-block">
                             <h2>What data do we delete</h2>
-                            <p>We securely destroy data held on:</p>
+                            <p>We securely wipe or physically destroy data stored on:</p>
                             <ul class="delete-list">
-                                <li><a href="Harddrivemediadestruction.html" class="inline-link">Hard drives</a>, SSDs and other internal storage in <a href="Computerrecycling.html" class="inline-link">computers</a> and <a href="Laptoprecycling.html" class="inline-link">laptops</a></li>
-                                <li><a href="ServerRecycling.html" class="inline-link">Servers</a>, storage arrays and networking hardware</li>
-                                <li><a href="Mobiledevicerecycling.html" class="inline-link">Mobile phones</a>, tablets and EPOS devices</li>
-                                <li><a href="Assetswecollectrecycle.html" class="inline-link">Printers and copiers</a> with internal memory</li>
-                                <li>USB drives, memory cards, backup tapes and other removable media</li>
-                                <li>Confidential paper documents, via our secure paper shredding service</li>
+                                <li>
+                                    <span class="delete-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="11" r="4"/><circle cx="12" cy="11" r="0.6"/><path d="M8 18.5h.01M16 18.5h.01"/></svg></span>
+                                    <span><a href="Harddrivemediadestruction.html" class="inline-link">Hard drives</a>, SSDs and built-in storage inside <a href="Computerrecycling.html" class="inline-link">computers</a> and <a href="Laptoprecycling.html" class="inline-link">laptops</a></span>
+                                </li>
+                                <li>
+                                    <span class="delete-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="7" rx="1.5"/><rect x="3" y="14" width="18" height="7" rx="1.5"/><path d="M7 6.5h.01M7 17.5h.01M11 6.5h6M11 17.5h6"/></svg></span>
+                                    <span><a href="ServerRecycling.html" class="inline-link">Servers</a>, storage arrays and network equipment</span>
+                                </li>
+                                <li>
+                                    <span class="delete-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/></svg></span>
+                                    <span><a href="Mobiledevicerecycling.html" class="inline-link">Mobile phones</a>, tablets and EPOS terminals</span>
+                                </li>
+                                <li>
+                                    <span class="delete-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 9V3h12v6"/><path d="M6 17H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="7" rx="1"/><path d="M17.5 12h.01"/></svg></span>
+                                    <span><a href="Assetswecollectrecycle.html" class="inline-link">Printers and copiers</a> with onboard memory or storage</span>
+                                </li>
+                                <li>
+                                    <span class="delete-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="7" y="9" width="10" height="13" rx="2"/><path d="M9 9V3h6v6"/><path d="M11 6h.01M13 6h.01"/></svg></span>
+                                    <span>USB sticks, memory cards, backup tapes and portable storage media</span>
+                                </li>
                             </ul>
-                            <p>See our <a href="Assetswecollectrecycle.html" class="inline-link">full list of what we collect</a> for the complete range. For the specific methods behind each service level, see <a href="DataDestructionMethods.html" class="inline-link">Secure Data erasure</a>, and our <a href="Documentscertificates.html" class="inline-link">accreditations and compliance</a>.</p>
+                            <p>Wiping follows <strong>NIST SP 800-88 Rev. 2</strong> and <strong>British HMG Infosec Standard 5</strong>, and drives that cannot be wiped by software are physically drilled rather than degaussed.</p>
+                            <p>Check our <a href="Assetswecollectrecycle.html" class="inline-link">full list of what we collect</a> for the complete range, <a href="DataDestructionMethods.html" class="inline-link">Secure Data erasure</a> for the wiping and destruction methods used, and our <a href="Documentscertificates.html" class="inline-link">accreditations and compliance</a> for certification details.</p>
                         </div>
 
                     </div>
@@ -906,51 +905,63 @@
                 <h2>Frequently asked questions</h2>
 
                 <div class="faq-item">
-                    <h3>Do you provide a certificate of data destruction?</h3>
-                    <p>Yes. Every collection includes a Certificate of Destruction as standard, and our enhanced service adds a full asset list and individual wiping reports for a complete audit trail. See <a href="Documentscertificates.html" class="inline-link">examples of our certificates</a>.</p>
+                    <h3>What is secure data destruction?</h3>
+                    <p>Secure data destruction permanently removes information stored on electronic devices, preventing unauthorised access or recovery.</p>
                 </div>
 
                 <div class="faq-item">
-                    <h3>How quickly can my IT equipment be collected?</h3>
-                    <p>Data left sitting on redundant equipment is a risk, so speed matters. We can usually collect any volume of IT assets from anywhere in the UK within a few days, and typically within 24 to 72 hours of your enquiry. To organise secure data destruction of your devices <a href="#book" class="inline-link">get in touch</a>.</p>
+                    <h3>Is deleting files or formatting a hard drive enough?</h3>
+                    <p>No. Deleted or formatted data can often be recovered. Secure destruction ensures information cannot be accessed again.</p>
                 </div>
 
                 <div class="faq-item">
-                    <h3>Where does data destruction actually take place?</h3>
-                    <p>Your equipment is transported in tracked vehicles to our secure facility in Reading, where destruction takes place under restricted access. We don't process data on-site during collection.</p>
+                    <h3>What types of equipment can you collect?</h3>
+                    <p>We collect laptops, desktops, servers, hard drives, SSDs and other IT equipment containing data.</p>
                 </div>
 
                 <div class="faq-item">
-                    <h3>Is your data destruction service GDPR compliant?</h3>
-                    <p>Yes. We're ICO registered for data protection, and every job is carried out to standards approved by the National Cyber Security Centre (NCSC).</p>
+                    <h3>How do you physically destroy hard drives?</h3>
+                    <p>We physically damage hard drives to make them unusable and prevent access to stored information.</p>
                 </div>
 
                 <div class="faq-item">
-                    <h3>Do you offer data destruction as a standalone service, without a full IT recycling collection?</h3>
-                    <p>Yes. If you only need drives or devices destroyed rather than a wider IT clearout, our <a href="Harddrivemediadestruction.html" class="inline-link">hard drive and media destruction service</a> covers this.</p>
+                    <h3>Can data be recovered from a physically damaged hard drive?</h3>
+                    <p>It depends on the extent of the damage. Proper physical destruction makes data recovery significantly more difficult or impossible.</p>
                 </div>
 
                 <div class="faq-item">
-                    <h3>Do I need an enhanced data destruction certificate?</h3>
-                    <p>Not always. A standard Certificate of Destruction is enough for most businesses, and it's included free with every collection. If you're in a regulated sector such as healthcare, finance or legal, or you need to prove destruction of a specific device to a client or auditor, the enhanced service's individual wiping reports give you that level of detail.</p>
+                    <h3>Do you provide a Certificate of Destruction?</h3>
+                    <p>Yes. A Certificate of Destruction provides written confirmation that the agreed destruction process has been completed.</p>
                 </div>
 
                 <div class="faq-item">
-                    <h3>Who is responsible for data security after IT equipment is recycled?</h3>
-                    <p>Under UK GDPR law your business is responsible until you can prove destruction has taken place. &mdash; <a href="DataSecurityArticles.html" class="inline-link">IT recycling is a legal matter not a logistics one</a>.</p>
+                    <h3>Do you destroy data on-site?</h3>
+                    <p>No. All data destruction takes place at our processing facility after collection.</p>
                 </div>
 
                 <div class="faq-item">
-                    <h3>Whose responsibility is it to destroy data securely?</h3>
-                    <p>Under UK GDPR, your organisation remains responsible for the data on equipment you dispose of, even once it's left your premises. Handing devices to an unaccredited recycler, or assuming deletion happens automatically, doesn't transfer that responsibility. It stays with you until you can prove destruction has taken place.</p>
+                    <h3>Is secure data destruction required under GDPR?</h3>
+                    <p>Businesses must ensure personal data is securely erased or destroyed when it is no longer required.</p>
                 </div>
 
                 <div class="faq-item">
-                    <h3>What are the risks of inadequate data destruction?</h3>
-                    <p><strong>Data breaches.</strong> Data that hasn't been properly erased can be recovered and used for fraud or further attacks, even from devices that look wiped or physically damaged.</p>
-                    <p><strong>Regulatory non-compliance.</strong> UK GDPR sets strict requirements for how personal data is handled and disposed of, with significant penalties for organisations that get it wrong.</p>
-                    <p><strong>Reputational damage.</strong> A breach caused by improper disposal can damage client trust and disrupt business operations, often at a cost well beyond the breach itself.</p>
-                    <p>Working with an accredited IT asset disposal (ITAD) partner closes off this exposure. We're ICO registered and NCSC-approved, and every device we process comes with a Certificate of Destruction, so you have evidence the risk has been dealt with, not just an assumption that it has.</p>
+                    <h3>Who is responsible for data stored on redundant equipment?</h3>
+                    <p>Your organisation remains responsible for protecting personal data until it has been securely destroyed.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>What happens to equipment after data destruction?</h3>
+                    <p>Equipment is assessed for reuse, refurbishment or responsible recycling, depending on its condition.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Do you offer UK-wide collections?</h3>
+                    <p>Yes. Contact us to discuss collection arrangements for your location and equipment volume.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>What are the risks of improper data destruction?</h3>
+                    <p>Improper destruction can lead to data breaches, financial losses, regulatory action and reputational damage.</p>
                 </div>
 
             </div>
@@ -976,6 +987,7 @@
                     <a href="index.html#services" class="sitemap-node">Our Services</a>
                     <ul class="sitemap-pages">
                         <li><a href="Assetswecollectrecycle.html">Assets we collect &amp; recycle</a></li>
+                        <li><a href="Documentscertificates.html">Documents &amp; certificates</a></li>
                         <li><a href="FAQs.html">FAQs</a></li>
                     </ul>
                 </li>
@@ -986,12 +998,6 @@
                         <li><a href="DataSecurityArticles.html">Data security articles</a></li>
                         <li><a href="Harddrivemediadestruction.html">Hard drive &amp; media destruction</a></li>
                         <li><a href="SecureDataDestruction.html" aria-current="page">Secure data destruction</a></li>
-                    </ul>
-                </li>
-                <li class="sitemap-branch">
-                    <a href="AboutUs.html" class="sitemap-node">About Us</a>
-                    <ul class="sitemap-pages">
-                        <li><a href="Documentscertificates.html">Documents &amp; certificates</a></li>
                     </ul>
                 </li>
                 <li class="sitemap-branch sitemap-branch-book">
@@ -1010,13 +1016,5 @@
     </footer>
 
     <script src="js/main.js"></script>
-    <script>
-        document.getElementById('destructionBookingForm').addEventListener('submit', function(e) {
-            e.preventDefault();
-            const firstName = document.getElementById('firstName').value;
-            alert(`Thanks, ${firstName}! Your collection request has been submitted.`);
-            this.reset();
-        });
-    </script>
 </body>
 </html>

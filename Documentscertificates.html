@@ -72,7 +72,7 @@
             background-color: var(--light-bg);
             border-radius: 0.75rem;
             padding: 3rem 4rem;
-            margin-bottom: 4rem;
+            margin-bottom: 0;
         }
 
         .example-section {
@@ -332,6 +332,7 @@
                     <a href="index.html#services" class="nav-link">Our Services</a>
                     <div class="nav-menu">
                         <a href="Assetswecollectrecycle.html">Assets we collect &amp; recycle</a>
+                        <a href="Documentscertificates.html">Documents &amp; certificates</a>
                         <a href="FAQs.html">FAQs</a>
                     </div>
                 </div>
@@ -344,12 +345,6 @@
                         <a href="SecureDataDestruction.html">Secure data destruction</a>
                     </div>
                 </div>
-                <div class="nav-item has-menu">
-                    <a href="AboutUs.html" class="nav-link">About Us</a>
-                    <div class="nav-menu">
-                        <a href="Documentscertificates.html">Documents &amp; certificates</a>
-                    </div>
-                </div>
                 <a href="Book.html#form-section" class="nav-cta">Book a Collection</a>
             </nav>
         </div>
@@ -359,7 +354,7 @@
         <!-- Hero Section -->
         <section class="page-hero page-hero-pattern page-hero-pattern-cert">
             <div class="page-hero-card">
-                <p class="breadcrumb"><a href="index.html">Home</a> &rarr; <a href="AboutUs.html">About us</a> &rarr; Certificates of destruction</p>
+                <p class="breadcrumb"><a href="index.html">Home</a> &rarr; <a href="index.html#services">Our Services</a> &rarr; Certificates of destruction</p>
                 <h1>Certificates of destruction &amp; compliance documentation</h1>
                 <p>Every collection we carry out comes with a complete set of compliance documentation as standard. This is not optional paperwork – it is the audit trail that protects your business.</p>
                 <a href="Book.html#form-section" class="btn-hero btn-hero-green">Book a free collection</a>
@@ -371,27 +366,40 @@
         <div class="container">
 
             <div class="content-block">
+                <h2>What documentation do you receive before collection?</h2>
+
+                <div class="doc-item">
+                    <h3>Asset Disposal Request Form</h3>
+                    <p>Before your collection takes place, you will receive an Asset Disposal Request form to complete. This captures your site contact details, an itemised breakdown of the hardware being collected (quantities, descriptions, and approximate age), and key logistical checks—such as lift access, disconnection status, and confirmation that all devices have been unenrolled from your management server.</p>
+                </div>
+            </div>
+			
+			<div class="content-block">
                 <h2>What documentation do you receive after collection?</h2>
 
                 <div class="doc-item">
-                    <h3>Waste Transfer Note (WTN)</h3>
-                    <p>A legally required document under the Environmental Protection Act 1990. It confirms that your waste has been transferred to a licensed carrier and records the type, quantity, and destination of the material collected. You are required to retain this for a minimum of two years.</p>
+                    <h3>Waste Transfer Note</h3>
+                    <p>Required under the Environmental Protection Act 1990 when handing waste over to an authorised carrier. Logs material category, quantity, and destination; retain for at least two years.</p>
                 </div>
 
                 <div class="doc-item">
-                    <h3>Certificate of Recycling</h3>
-                    <p>Confirms that the equipment collected has been processed in accordance with the WEEE Regulations. This is the document you need to demonstrate compliance if your organisation is subject to audit or due diligence by clients or regulators.</p>
+                    <h3>Certificate of Erasure</h3>
+                    <p>Confirms software-wiped drives were sanitised to NIST SP 800-88 Rev. 2 and UK HMG Infosec Standard 5.</p>
                 </div>
 
                 <div class="doc-item">
-                    <h3>Standard Data Destruction Certificate</h3>
-                    <p>Confirms that data has been destroyed to an NCSC-approved standard. This is the evidence you need to demonstrate GDPR compliance in relation to data-bearing hardware.</p>
-                    <p class="enhanced-note">For organisations that require enhanced accountability, we offer individual asset-level Enhanced Data Destruction Certificates with full asset tracking. This is available for an additional fee and is particularly relevant for clients in healthcare, finance, and legal services. Please request this at the point of booking.</p>
+                    <h3>Certificate of Destruction</h3>
+                    <p>Confirms drives that could not be wiped were physically destroyed (such as by drilling) rather than degaussed.</p>
                 </div>
 
                 <div class="doc-item">
-                    <h3>Carbon Offset Certificate</h3>
-                    <p>Issued with every collection, documenting the verified carbon offset associated with your recycling activity. This can be included in your CSR or ESG reporting as evidence of measurable environmental benefit.</p>
+                    <h3>Data Sanitisation Summary</h3>
+                    <p>Summarises the data wiping and physical destruction carried out across collected storage devices.</p>
+                </div>
+
+                <div class="doc-item">
+                    <h3>Optional Individual Asset-Level Enhanced Data Destruction Certificate</h3>
+                    <p>Available for <strong>£5 + VAT per drive</strong>, providing an individual, serial-tracked certificate and detailed per-drive sanitisation log. Request at the time of booking.</p>
                 </div>
             </div>
 
@@ -440,49 +448,80 @@
                 </div>
             </div>
 
-            <!-- Learn More Section -->
-            <div class="learn-more">
-                <h2>Learn more</h2>
-                <p>Read more about these certificates and why they are important on our <a href="SecureDataDestruction.html" class="inline-link">secure data destruction page</a>. You can also contact us to ask a question about them — we are here to make recycling your IT waste compliant and hassle-free.</p>
-            </div>
-
         </div> <!-- End container -->
 
-        <!-- Bottom Feature Cards Section -->
-        <section class="bottom-features">
-            <div class="container">
-                <h2>Here's why businesses recycle their IT with us</h2>
-                <p>Secure, carbon-negative IT recycling with free qualifying collections, data destruction and certificates always provided.</p>
+        <!-- Ready to book: the ITAD process box (the same on every page, styled in css/styles.css) -->
+        <section class="book-cta" id="book">
+            <h2 class="book-cta-title">Ready to book?</h2>
 
-                <div class="feature-grid">
-                    <div class="feature-card">
-                        <div class="feature-icon">&#128230;</div>
-                        <h3>Free qualifying collections</h3>
-                        <p>Free collection for 10+ qualifying laptops, PCs or servers.</p>
+            <div class="cta-banner">
+                <h2>Our ITAD Process is simple!</h2>
+                <p class="sub-heading">We make sustainable IT disposal simple for all businesses &amp; institutions.</p>
+
+                <div class="cta-grid">
+                    <!-- Card 1 -->
+                    <div class="cta-card">
+                        <svg class="cta-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M2 12h20"/>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                        <h3>Book</h3>
+                        <p>Fill in the form and book a collection date. Free qualifying collections for 10+ devices.</p>
                     </div>
 
-                    <div class="feature-card">
-                        <div class="feature-icon">&#9993;&#65039;</div>
-                        <h3>Certificates provided</h3>
-                        <p>You receive the documentation you need for your records.</p>
+                    <!-- Card 2 -->
+                    <div class="cta-card">
+                        <svg class="cta-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M1 3h15v13H1z"/>
+                            <path d="M16 8h4l3 3v5h-7V8z"/>
+                            <circle cx="5.5" cy="18.5" r="2.5"/>
+                            <circle cx="18.5" cy="18.5" r="2.5"/>
+                        </svg>
+                        <h3>Collect</h3>
+                        <p>We securely collect your IT equipment directly from your premises, ensuring every device is handled safely and transported.</p>
                     </div>
 
-                    <div class="feature-card">
-                        <div class="feature-icon">&#128274;</div>
-                        <h3>Secure data destruction</h3>
-                        <p>Data-bearing devices are securely erased, degaussed or destroyed where required.</p>
+                    <!-- Card 3 -->
+                    <div class="cta-card">
+                        <svg class="cta-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                        </svg>
+                        <h3>We handle the data</h3>
+                        <p>All <a href="SecureDataDestruction.html" class="inline-link">data is securely erased.</a> Devices that cannot be securely erased are <a href="DataDestructionMethods.html" class="inline-link">securely destroyed</a> and disposed of responsibly.</p>
                     </div>
 
-                    <div class="feature-card">
-                        <div class="feature-icon">&#127757;</div>
-                        <h3>Carbon-negative recycling</h3>
-                        <p>Reuse-first processing, UK-based handling and twice the CO2 offset.</p>
+                    <!-- Card 4 -->
+                    <div class="cta-card">
+                        <svg class="cta-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                        <h3>Certifications provided</h3>
+                        <p>We provide <a href="Documentscertificates.html" class="inline-link">all the certificates and records</a> for your compliance.</p>
+                    </div>
+
+                    <!-- Card 5 -->
+                    <div class="cta-card">
+                        <svg class="cta-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 19H3v-4"/>
+                            <path d="M21 12a9 9 0 0 0-15-6.7L3 9"/>
+                            <path d="M3 5v4h4"/>
+                            <path d="M17 5h4v4"/>
+                            <path d="M3 12a9 9 0 0 0 15 6.7l3-3.7"/>
+                            <path d="M21 19v-4h-4"/>
+                        </svg>
+                        <h3>Recycle & Reuse</h3>
+                        <p>Suitable equipment is refurbished, reused or responsibly recycled.</p>
                     </div>
                 </div>
 
-                <div class="action-buttons">
-                    <a href="Book.html#form-section" class="btn-primary">Book a Collection</a>
-                    <a href="Assetswecollectrecycle.html" class="btn-secondary">What We Collect</a>
+                <p class="cta-footer-text">Book your collection today and let us take care of compliance, security, and sustainability with transparent, certified recycling:</p>
+
+                <div class="cta-actions">
+                    <a href="Book.html#form-section" class="btn-lime">BOOK A COLLECTION</a>
+                    <a href="tel:07904010708" class="btn-phone">07904010708</a>
                 </div>
             </div>
         </section>
@@ -507,6 +546,7 @@
                     <a href="index.html#services" class="sitemap-node">Our Services</a>
                     <ul class="sitemap-pages">
                         <li><a href="Assetswecollectrecycle.html">Assets we collect &amp; recycle</a></li>
+                        <li><a href="Documentscertificates.html" aria-current="page">Documents &amp; certificates</a></li>
                         <li><a href="FAQs.html">FAQs</a></li>
                     </ul>
                 </li>
@@ -517,12 +557,6 @@
                         <li><a href="DataSecurityArticles.html">Data security articles</a></li>
                         <li><a href="Harddrivemediadestruction.html">Hard drive &amp; media destruction</a></li>
                         <li><a href="SecureDataDestruction.html">Secure data destruction</a></li>
-                    </ul>
-                </li>
-                <li class="sitemap-branch">
-                    <a href="AboutUs.html" class="sitemap-node">About Us</a>
-                    <ul class="sitemap-pages">
-                        <li><a href="Documentscertificates.html" aria-current="page">Documents &amp; certificates</a></li>
                     </ul>
                 </li>
                 <li class="sitemap-branch sitemap-branch-book">

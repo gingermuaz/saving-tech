@@ -539,6 +539,7 @@
                     <a href="index.html#services" class="nav-link">Our Services</a>
                     <div class="nav-menu">
                         <a href="Assetswecollectrecycle.html">Assets we collect &amp; recycle</a>
+                        <a href="Documentscertificates.html">Documents &amp; certificates</a>
                         <a href="FAQs.html">FAQs</a>
                     </div>
                 </div>
@@ -549,12 +550,6 @@
                         <a href="DataSecurityArticles.html">Data security articles</a>
                         <a href="Harddrivemediadestruction.html">Hard drive &amp; media destruction</a>
                         <a href="SecureDataDestruction.html">Secure data destruction</a>
-                    </div>
-                </div>
-                <div class="nav-item has-menu">
-                    <a href="AboutUs.html" class="nav-link">About Us</a>
-                    <div class="nav-menu">
-                        <a href="Documentscertificates.html">Documents &amp; certificates</a>
                     </div>
                 </div>
                 <a href="Book.html#form-section" class="nav-cta">Book a Collection</a>
@@ -644,7 +639,14 @@
                 </div>
 
                 <!-- Form 1: IT Collection -->
-                <form class="booking-form form-content active" id="form-it-collection">
+                <form class="booking-form form-content active" id="form-it-collection" action="https://formsubmit.co/Helal0121@gmail.com" method="POST" enctype="multipart/form-data">
+                    <!-- Sent by FormSubmit (formsubmit.co) to Saving Tech by email; see js/main.js -->
+                    <input type="hidden" name="_subject" value="New IT collection request (savingtech.co.uk)">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next" value="https://savingtech.co.uk/ThankYou.html">
+                    <input type="hidden" name="sent_from" value="savingtech.co.uk/Book.html">
+                    <div class="form-honeypot" aria-hidden="true"><label>Leave this field empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
                     <h3 class="form-section-title">IT collection</h3>
                     <p class="form-subtitle">Tell us what IT and devices you need collected.</p>
 
@@ -690,10 +692,10 @@
                     <div class="form-group">
                         <label class="group-title">IT Asset Checklist</label>
                         <div class="file-upload-box">
-                            <input type="file" class="file-input file-input-hidden" multiple name="asset_checklist">
+                            <input type="file" class="file-input file-input-hidden" name="asset_checklist" aria-label="IT asset checklist file">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
-                            <p>Drag & Drop Files, <span class="upload-link">Choose Files to Upload</span></p>
-                            <p class="file-name-display file-name-text"></p>
+                            <p>Drag & Drop a File, <span class="upload-link">Choose a File to Upload</span></p>
+                            <p class="file-name-display file-name-text" aria-live="polite"></p>
                         </div>
                         <p class="input-hint">If you completed our handy <a href="downloads/asset-tracking.xlsx" download>IT recycling checklist</a>, you can upload it here.</p>
                     </div>
@@ -726,7 +728,14 @@
                 </form>
 
                 <!-- Form 2: On-site IT Recycling -->
-                <form class="booking-form form-content" id="form-onsite-recycling">
+                <form class="booking-form form-content" id="form-onsite-recycling" action="https://formsubmit.co/Helal0121@gmail.com" method="POST">
+                    <!-- Sent by FormSubmit (formsubmit.co) to Saving Tech by email; see js/main.js -->
+                    <input type="hidden" name="_subject" value="New on-site Saving Bin order (savingtech.co.uk)">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next" value="https://savingtech.co.uk/ThankYou.html?form=order">
+                    <input type="hidden" name="sent_from" value="savingtech.co.uk/Book.html">
+                    <div class="form-honeypot" aria-hidden="true"><label>Leave this field empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
                     <h3 class="form-section-title">On-site IT recycling</h3>
                     <p class="form-subtitle">Tell us about your ongoing recycling requirements.</p>
 
@@ -734,19 +743,19 @@
                         <label>What size bin do you need? <span class="required">*</span></label>
                         <div class="radio-options">
                             <label class="radio-item">
-                                <input type="radio" name="bin_size" value="165" data-vat="25.00" checked>
+                                <input type="radio" name="bin_size" value="240L Saving Bin – £165.00" data-price="165" data-vat="25.00" checked>
                                 <span>240L Saving Bin – £165.00</span>
                             </label>
                             <label class="radio-item">
-                                <input type="radio" name="bin_size" value="285" data-vat="45.00">
+                                <input type="radio" name="bin_size" value="660L Saving Bin – £285.00" data-price="285" data-vat="45.00">
                                 <span>660L Saving Bin – £285.00</span>
                             </label>
                             <label class="radio-item">
-                                <input type="radio" name="bin_size" value="315" data-vat="50.00">
+                                <input type="radio" name="bin_size" value="1100L Saving Bin – £315.00" data-price="315" data-vat="50.00">
                                 <span>1100L Saving Bin – £315.00</span>
                             </label>
                             <label class="radio-item">
-                                <input type="radio" name="bin_size" value="315" data-vat="50.00">
+                                <input type="radio" name="bin_size" value="820L Pallet box – £315.00" data-price="315" data-vat="50.00">
                                 <span>820L Pallet box – £315.00</span>
                             </label>
                         </div>
@@ -804,7 +813,6 @@
                         <div class="summary-card">
                             <div>
                                 <h4>Secure payment <span class="required">*</span></h4>
-                                <p class="card-subtext">Secure payments are handled with Stripe.</p>
                             </div>
                         </div>
 
@@ -838,7 +846,14 @@
                 </form>
 
                 <!-- Form 3: Send IT by Post -->
-                <form class="booking-form form-content" id="form-send-post">
+                <form class="booking-form form-content" id="form-send-post" action="https://formsubmit.co/Helal0121@gmail.com" method="POST" enctype="multipart/form-data">
+                    <!-- Sent by FormSubmit (formsubmit.co) to Saving Tech by email; see js/main.js -->
+                    <input type="hidden" name="_subject" value="New send IT by post enquiry (savingtech.co.uk)">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next" value="https://savingtech.co.uk/ThankYou.html">
+                    <input type="hidden" name="sent_from" value="savingtech.co.uk/Book.html">
+                    <div class="form-honeypot" aria-hidden="true"><label>Leave this field empty <input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
                     <h3 class="form-section-title">Send IT by post</h3>
                     <p class="form-subtitle">Tell us what you'd like to send.</p>
 
@@ -895,10 +910,10 @@
                     <div class="form-group">
                         <label class="group-title">IT Asset Checklist</label>
                         <div class="file-upload-box">
-                            <input type="file" class="file-input file-input-hidden" multiple name="asset_checklist">
+                            <input type="file" class="file-input file-input-hidden" name="asset_checklist" aria-label="IT asset checklist file">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
-                            <p>Drag & Drop Files, <span class="upload-link">Choose Files to Upload</span></p>
-                            <p class="file-name-display file-name-text"></p>
+                            <p>Drag & Drop a File, <span class="upload-link">Choose a File to Upload</span></p>
+                            <p class="file-name-display file-name-text" aria-live="polite"></p>
                         </div>
                         <p class="input-hint">If you completed our handy <a href="downloads/asset-tracking.xlsx" download>IT recycling checklist</a>, you can upload it here.</p>
                     </div>
@@ -951,6 +966,7 @@
                     <a href="index.html#services" class="sitemap-node">Our Services</a>
                     <ul class="sitemap-pages">
                         <li><a href="Assetswecollectrecycle.html">Assets we collect &amp; recycle</a></li>
+                        <li><a href="Documentscertificates.html">Documents &amp; certificates</a></li>
                         <li><a href="FAQs.html">FAQs</a></li>
                     </ul>
                 </li>
@@ -961,12 +977,6 @@
                         <li><a href="DataSecurityArticles.html">Data security articles</a></li>
                         <li><a href="Harddrivemediadestruction.html">Hard drive &amp; media destruction</a></li>
                         <li><a href="SecureDataDestruction.html">Secure data destruction</a></li>
-                    </ul>
-                </li>
-                <li class="sitemap-branch">
-                    <a href="AboutUs.html" class="sitemap-node">About Us</a>
-                    <ul class="sitemap-pages">
-                        <li><a href="Documentscertificates.html">Documents &amp; certificates</a></li>
                     </ul>
                 </li>
                 <li class="sitemap-branch sitemap-branch-book">
@@ -1027,17 +1037,33 @@
 
         binRadios.forEach(radio => {
             radio.addEventListener('change', (e) => {
-                const val = parseFloat(e.target.value).toFixed(2);
+                const val = parseFloat(e.target.getAttribute('data-price')).toFixed(2);
                 const vat = parseFloat(e.target.getAttribute('data-vat')).toFixed(2);
                 orderTotalDisplay.innerHTML = `£${val}`;
                 vatDetailDisplay.innerHTML = `Includes VAT of £${vat}`;
             });
         });
 
-        // File Upload Interactivity
+        // File Upload Interactivity: one checklist file per form. FormSubmit
+        // emails it as an attachment and accepts up to 10 MB per submission.
+        const maxUploadBytes = 10 * 1024 * 1024;
+
         document.querySelectorAll('.file-upload-box').forEach(box => {
             const fileInput = box.querySelector('input[type="file"]');
             const fileNameDisplay = box.querySelector('.file-name-display');
+
+            // Show the chosen file's name, or clear a file that is too large
+            const showChosenFile = () => {
+                const file = fileInput.files[0];
+                if (!file) {
+                    fileNameDisplay.textContent = '';
+                } else if (file.size > maxUploadBytes) {
+                    fileInput.value = '';
+                    fileNameDisplay.textContent = `${file.name} is over 10 MB, which is too large to send. Please choose a smaller file.`;
+                } else {
+                    fileNameDisplay.textContent = `Selected: ${file.name}`;
+                }
+            };
 
             // Trigger file dialog on box click
             box.addEventListener('click', () => {
@@ -1048,17 +1074,9 @@
                 e.stopPropagation();
             });
 
-            // Show selected file name(s)
-            fileInput.addEventListener('change', (e) => {
-                if (fileInput.files.length > 0) {
-                    const fileNames = Array.from(fileInput.files).map(f => f.name).join(', ');
-                    fileNameDisplay.textContent = `Selected: ${fileNames}`;
-                } else {
-                    fileNameDisplay.textContent = '';
-                }
-            });
+            fileInput.addEventListener('change', showChosenFile);
 
-            // Drag and drop support
+            // Drag and drop support (the first file dropped is used)
             box.addEventListener('dragover', (e) => {
                 e.preventDefault();
                 box.style.borderColor = 'var(--lime-accent)';
@@ -1072,23 +1090,15 @@
                 e.preventDefault();
                 box.style.borderColor = '#cbd5e1';
                 if (e.dataTransfer.files.length > 0) {
-                    fileInput.files = e.dataTransfer.files;
-                    const fileNames = Array.from(e.dataTransfer.files).map(f => f.name).join(', ');
-                    fileNameDisplay.textContent = `Selected: ${fileNames}`;
+                    const chosen = new DataTransfer();
+                    chosen.items.add(e.dataTransfer.files[0]);
+                    fileInput.files = chosen.files;
+                    showChosenFile();
                 }
             });
         });
 
-        // Form submission handling
-        formContents.forEach(form => {
-            form.addEventListener('submit', function(e) {
-                e.preventDefault();
-                alert('Thank you for your submission!');
-                this.reset();
-                // Clear file display names after reset
-                document.querySelectorAll('.file-name-display').forEach(el => el.textContent = '');
-            });
-        });
+        // Sending the forms is handled in js/main.js (FormSubmit).
     </script>
 </body>
 </html>

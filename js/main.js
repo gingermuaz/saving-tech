@@ -33,13 +33,41 @@
         });
     }
 
-    // Newsletter sign-up forms
-    // NOTE: these are not connected to a mailing-list service yet.
-    document.querySelectorAll('form.newsletter-form').forEach(function (form) {
-        form.addEventListener('submit', function (e) {
-            e.preventDefault();
-            alert('Thank you for subscribing!');
-            form.reset();
+    // Website forms: booking, enquiry and email list sign-up forms.
+    // Each form posts to FormSubmit (formsubmit.co), which emails the
+    // submission to Saving Tech and then sends the visitor to ThankYou.html
+    // (the form's hidden _next field). The forms work without this script;
+    // it shows "Sending..." on the button so a form isn't sent twice, and when
+    // the site is tested on this computer (localhost) it brings the visitor
+    // back to the local thank-you page instead of the live one.
+    var sendForms = document.querySelectorAll('form[action^="https://formsubmit.co/"]');
+    var testingLocally = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
+    sendForms.forEach(function (form) {
+        var next = form.querySelector('input[name="_next"]');
+        if (next && testingLocally) {
+            next.value = location.origin + location.pathname.replace(/[^\/]*$/, '') + next.value.split('/').pop();
+        }
+        form.addEventListener('submit', function () {
+            var button = form.querySelector('[type="submit"]');
+            if (button && !button.disabled) {
+                button.setAttribute('data-label', button.textContent);
+                button.textContent = 'Sending\u2026';
+                button.disabled = true;
+                form.setAttribute('aria-busy', 'true');
+            }
+        });
+    });
+    // Coming back with the browser's Back button can show the page as it was
+    // left, so put the buttons back to normal
+    window.addEventListener('pageshow', function () {
+        sendForms.forEach(function (form) {
+            var button = form.querySelector('[type="submit"][data-label]');
+            if (button) {
+                button.textContent = button.getAttribute('data-label');
+                button.removeAttribute('data-label');
+                button.disabled = false;
+            }
+            form.removeAttribute('aria-busy');
         });
     });
 
